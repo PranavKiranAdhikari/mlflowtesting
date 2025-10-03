@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/HP/Desktop/mlflow_example/mlruns/791000750919452150
+creation_time: 1759479879420
+experiment_id: '791000750919452150'
+last_update_time: 1759479879420
+lifecycle_stage: active
+name: Digits-Classifier

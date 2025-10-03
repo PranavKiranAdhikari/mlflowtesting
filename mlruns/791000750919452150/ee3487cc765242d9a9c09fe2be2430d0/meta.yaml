@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/Desktop/mlflow_example/mlruns/791000750919452150/ee3487cc765242d9a9c09fe2be2430d0/artifacts
+end_time: 1759479904710
+entry_point_name: ''
+experiment_id: '791000750919452150'
+lifecycle_stage: active
+run_id: ee3487cc765242d9a9c09fe2be2430d0
+run_name: handsome-yak-65
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759479897208
+status: 3
+tags: []
+user_id: HP
